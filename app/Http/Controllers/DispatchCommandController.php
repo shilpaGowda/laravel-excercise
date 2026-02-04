@@ -27,7 +27,7 @@ class DispatchCommandController extends Controller
                 'message' => 'X-Tenant-Id header is required.',
             ], 400);
         }
-
+        
         $validated = $request->validate([
             'command_id' => ['required', 'uuid'],
             'target_id'  => ['required', 'string', 'max:255'],
